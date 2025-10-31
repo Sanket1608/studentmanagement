@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Students</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+<div class="students-page">
+
+    <!-- Greeting Section -->
+    <div class="greeting">
+        <h1>Hello, <span th:text="${username}">User</span> 👋</h1>
+        <p>Welcome to the Student Portal</p>
+    </div>
+
+    <!-- Student List -->
+    <div class="students-list">
+        <div class="student-card" th:each="s, stat : ${students}">
+             
+            <h2 th:text="${s.name}">Student Name</h2>
+            <p><strong>Email:</strong> <span th:text="${s.email}">example@email.com</span></p>
+            <p><strong>Course:</strong> <span th:text="${s.course}">Course Name</span></p>
+        </div>
+    </div>
+
+</div>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <title>Admin Dashboard</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+</head>
+<body>
+    <div class="container">
+        <h1>Admin Dashboard</h1>
+        <p>Welcome, Admin!</p>
+        
+        <div class="menu">
+            <a th:href="@{/admin/students}" class="btn">Manage Students</a>
+            <a th:href="@{/}" class="btn">View Public Page</a>
+            <a th:href="@{/logout}" class="btn logout">Logout</a>
+        </div>
+    </div>
+</body>
+</html>
